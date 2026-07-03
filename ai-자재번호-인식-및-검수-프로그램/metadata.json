@@ -1,0 +1,6 @@
+{
+  "name": "AI 자재번호 인식 및 검수 프로그램",
+  "description": "사진 속 9자리 자재번호를 AI로 자동 인식하고, 크롭 이미지와 검출 텍스트를 비교 검증하여 자재번호로 파일명을 일괄 변경해주는 도구",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
